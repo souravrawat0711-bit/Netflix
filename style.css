@@ -1,0 +1,95 @@
+body {
+    margin: 0;
+    background: #111;
+    font-family: Arial;
+    color: white;
+}
+
+/* Navbar */
+.navbar {
+    position: fixed;
+    width: 100%;
+    padding: 20px;
+    background: transparent;
+    z-index: 10;
+}
+
+.logo {
+    color: red;
+}
+
+/* Banner */
+
+.banner {
+    position: relative;
+    height: 85vh;
+    background: 
+        linear-gradient(to top, rgba(0,0,0,0.8), rgba(0,0,0,0.2)),
+        url('https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRVT28hbIianT2cWHA_zyg17yzAQRfq5FaSeyG05RU4HdEXJ6yY'); /* Money Heist image */
+    
+    background-size: cover;
+    background-position: center;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding-left: 50px;
+}
+
+.banner-content {
+    max-width: 400px;
+}
+
+.banner h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.banner p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+.banner button {
+    padding: 10px 20px;
+    margin-right: 10px;
+    border: none;
+    font-size: 1rem;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.banner button:first-child {
+    background-color: white;
+    color: black;
+}
+
+.banner button:last-child {
+    background-color: rgba(109, 109, 110, 0.7);
+    color: white;
+}
+/* Rows */
+.row {
+    margin-left: 20px;
+}
+
+.row-posters {
+    display: flex;
+    overflow-x: scroll;
+    padding: 20px;
+}
+
+.row-posters img {
+    width: 150px;
+    margin-right: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.row-posters img:hover {
+    transform: scale(1.2);
+}
+
+/* Trailer */
+#trailer {
+    margin: 20px;
+}
